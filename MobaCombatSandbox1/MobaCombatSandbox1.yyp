@@ -35,7 +35,11 @@
   },
   "name":"MobaCombatSandbox1",
   "resources":[
+    {"id":{"name":"obj_click_marker","path":"objects/obj_click_marker/obj_click_marker.yy",},},
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_click_marker","path":"sprites/spr_click_marker/spr_click_marker.yy",},},
+    {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
