@@ -11,7 +11,7 @@ This project serves as a systems-engineering sandbox to implement standard compe
 
 - [x] **Right-Click MOBA Movement:** Smooth vector interpolation (`lengthdir`), angle lerping, and click-marker feedback.
 - [x] **Finite State Machine (FSM):** Clean `enum` and `switch` state architecture (`IDLE`, `MOVING`, `CASTING`, `STUNNED`).
-- [ ] **Training Dummy & Damage Math:** Armor/Magic Resist mitigation formulas and floating combat text.
+- [x] **Training Dummy & Damage Math:** Armor/Magic Resist mitigation formulas and floating combat text.
 - [ ] **Modular Ability System (Q, W, E, R):** Skillshots, dashes, shields, and delayed AoE mechanics with cooldown management.
 - [ ] **Buffs & Debuffs Manager:** Data-driven status effects (slows, stuns, temporary shields).
 - [ ] **Object Pooling:** Memory optimization for projectiles and visual effects.
